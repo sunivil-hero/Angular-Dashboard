@@ -1,0 +1,11 @@
+/* e.g., in styles.scss or your main component styles */
+.main-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #ecf0f1;
+}

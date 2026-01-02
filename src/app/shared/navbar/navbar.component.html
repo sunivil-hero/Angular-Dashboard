@@ -1,0 +1,36 @@
+<div class="navbar">
+  <div class="nav-left"></div>
+  <div class="nav-right">
+    <button class="Dark toggle" (click)="toggleisDarkMode()">
+      <i class="fas" [ngClass]="isDark ? 'fa-sun'  :  'fa-moon'"></i>
+    </button>
+
+    <div class="profile" (click)= "toggleDropdown()">
+      <div class="profile-circle">s</div>
+      <span class="profile-name">sunivil de hero</span>
+
+      <div class="dropdown-menu" [class.show]="dropdownOpen">
+        <div class="user-info d.flex align-items-center gap-2 p-3">
+          <div class="profile-circle">s</div>
+          <div>
+          <p class="user-name mb-0">sunivil de hero</p>
+            <p class="user-email mb-0">sunivil&#64; gmail.com</p>
+          </div>
+        </div>
+        <a class="menu-link">
+  <i class="fas fa-user"></i> View Profile
+</a>
+<a class="menu-link">
+  <i class="fas fa-wallet"></i> Check Wallet
+</a>
+<a class="menu-link">
+  <i class="fas fa-shield-alt"></i> Verifications  
+</a>
+<div class="divider"></div>
+<a class="menu-link logout">
+  <i class="fas fa-sign-out-alt"></i> Logout  
+</a>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,128 @@
+<div class=" container mx-auto" style="padding-top: 100px;">
+    <div class="d-flex justify-content-between align-items-center">
+    <div class="d-flex align-items-center gap-2">
+        <div>
+            <img src="https://images.deepai.org/art-image/4ba5ef4bc8c04714b6ecc6ddd4e9cc6b/a-young-man-in-a-white-shirt-and-tie.jpg" alt="profile"
+            style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+        </div>
+        <div class="text-wide">
+            <span style="display: block; font-size: 32px; font-weight: 600;">sunivil de hero</span>
+            <span style="display: block;font-size: 16px; color: gray">wellocome,here is the briefy summary of your account</span>
+        </div>
+    </div>
+
+
+    <div class="d-flex gap-2">
+        <p class="px-3 py-2 fw-semibold text-white" 
+        style="border:none; border-radius: 3px;
+         font-size: 14px;
+         background-color: rgba(92, 26, 214);
+          cursor:pointer;">
+            deposit money</p>
+
+            <p class="px-3 py-2 fw-semibold text-white" 
+        style="border:none; border-radius: 3px;
+         font-size: 14px;
+         background-color: #feae30;
+          cursor:pointer;">
+            Withdraw money</p>
+    </div>
+    </div>
+
+    <div class="card-grid mt-5 p-3">
+        <div class="row gap-1" *ngFor="let row of [0,1]">
+            <div class="card1"
+             *ngFor="let item of cards.slice(row*4, (row+1)*4)">
+
+        
+<div>
+    <p style="font-size: 16px; color: #ffaf30;" class="mb-0 text-start w-100 fw-semibold">{{item.title}}</p>
+    <p style="font-size: 14px; color:#9998a0" class="mb-0">{{item.desc}}</p>
+    <p class="price text-start">{{item.price}}</p>
+</div>
+<div class="round-img2">
+    <img src="{{item.img}}" alt="" style="width: 50px; height: 50px;">
+</div>
+        </div>
+        </div>
+    </div>
+    <div class="card1" style="cursor: pointer;">
+        <div>
+            <p style="font-size: 14px; color: burlywood;" class="mb-0">check all</p>
+            <p style="font-size: 18px; color:white;" class="mb-0 text-start fw-semibold">wallet balance</p>
+        </div>
+        <div class="text-white fs-3" style="position: relative; padding: 10px;">
+    <i class="fas fa-arrow-right" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); color: white; font-size: 20px;"></i>
+</div>
+    </div>
+    <div class="d-flex gap-3 mt-5 align-items-stretch">
+        <div class="d-flex gap-3 p-4 mt-3 justify-content-center align-items-center " >
+            <div>
+              <p style="font-size: 18px; color: white;" 
+              class="mb-0 fw-semibold">profile QR code</p>
+                <img src="data:image/png;base64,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"
+                 alt="QR" class="mt-2" style="width: 150px;">
+                <p class="px-3 py-1 text-center text-white"
+                 style="border: none; border-radius: 3px; font-size: 14px;
+                background-color: rgba(92, 26, 214);">Print Code</p>
+            </div>
+            <div>
+                <p class="mb-0 text-white fw-semibold"
+                 style="font-size: 14px; min-width: 280px;">
+                    Send or Receive Money</p>
+                <P style="font-size: 16px; color: rgb(160, 62, 62);" class="mb-0 text-start">
+                    Use the QR Code to easly handle your transaction</P>
+            </div>
+            
+            <div class="gap-3 p-4 shadow-rounded-3 text-center" 
+        style="background-color: #25212f;
+         border-radius: 5px;
+          flex-direction: column;
+          justify-content: space-between;">
+          <p style="font-size: 16px ;
+           padding: 12px; 
+           min-width: 5px;"
+           class="mb-0 text-white fw-semibold">
+            Contact Support Ticket</p>
+            <p style="font-size: 14px; line-height: 1.5;
+             color: grey;" class="mb-0 text-white mt-2">
+                create the ticket on the problem, <br>
+                 you are facing and the team 
+            will get back to you soon,or <br>
+            dedicated team support is here to 
+            help you on every step of the way
+        </p>
+        <button class="px-4 py-2 text-center text-white-rounded-3 border-0"
+                 style="border: none; border-radius: 3px; font-size: 14px;
+                background-color: rgba(92, 26, 214);">Contact support</button>
+            </div>
+        </div>
+    </div>
+    <div class="py-5">
+        <div class="d-flex justify-content-between">
+            <p class="text-white" style="font-size: 16px;">Recent Activities</p>
+            <P class="text-white" style="font-size: 16px;">See all transactions
+                <i class="fas fa-arrow-right"></i>
+            </P>
+        </div>
+        <div class="table-container">
+            <div class="table-row" *ngFor=" let user of users">
+                   <!--left section-->
+                <div class="left-section">
+                    <div class="profile-circle">{{user.name.charAt(0)}}</div>
+                    <div class="details">
+                        <div class="name">{{user.name}}</div>
+                        <div class="date">{{user.date}}</div>
+                    </div>
+                </div>
+                <!--right section-->
+                
+                    <div class="right-section">
+                        {{user.price}}
+                    </div>
+                    <p class="text-success">{{user.status}}</p>
+            </div>
+
+        </div>
+    </div>
+</div>

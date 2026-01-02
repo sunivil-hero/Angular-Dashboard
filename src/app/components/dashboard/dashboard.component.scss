@@ -1,0 +1,79 @@
+.card1{
+    background-color: #25212f;
+    padding: 20px;
+    max-width: 20%;
+    gap: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.round-img2{
+   width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-grid{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.price{
+    font-style: 12px;
+    color: antiquewhite;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.table-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.right-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 120px;   
+}
+.price {
+ font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+.table-row{
+    display: flex;
+  justify-content: space-between;
+  align-content: center;
+  padding: 7px 16px;
+  background-color: #25212f;
+  border-radius: 4px;
+  color: white;
+}
+.left-section{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1px;
+}
+.profile-circle{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 217, 0);
+    font-weight: 700;
+}
+.details .name{
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+}
+
+.details .date{
+    font-size: 14px;
+    color: gray;
+}
